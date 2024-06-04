@@ -1,7 +1,7 @@
 ## Minikube
 ```bash
 # in MacOS
-$ yum install minikube
+$ brew install minikube
 ```
 
 NOTE: minikube는 container manager 가 필요합니다 (e.g. `Docker`, `colima`, ...)
