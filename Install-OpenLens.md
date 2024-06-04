@@ -10,3 +10,7 @@
 ```bash
 $ brew install --cask openlens
 ```
+
+#### Optional) Pod Shell Extension
+- Terminal을 통해 Pod workload 의 컨테이너 내부로 접근하게 해주는 extension을 설치.
+- 설치는 https://1minute-before6pm.tistory.com/47 를 참고
