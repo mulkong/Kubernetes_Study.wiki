@@ -1,6 +1,4 @@
-## OpenLens
 - Ref: https://github.com/MuhammedKalkan/OpenLens
-
 ![image](https://github.com/mulkong/Kubernetes_Study/assets/40512250/aa824824-7ddc-4dd2-85f5-f292a4ecc076)
 
 ### Why OpenLens?
